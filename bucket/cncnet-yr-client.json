@@ -1,13 +1,13 @@
 {
-    "version": "9.5.1",
+    "version": "9.5.3",
     "description": "Multiplayer client for Red Alert 2 and Yuri's Revenge",
     "homepage": "https://cncnet.org/yuris-revenge",
     "license": "Freeware",
     "notes": "Copy this to the Red Alert 2 Directory and run the installer",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CnCNet/cncnet-yr-client-package/releases/download/yr-9.5.1/CnCNet5_YR_Installer_9.5.1.exe",
-            "hash": "1f65d7a936cd623d1c04eb3bc668b451e09e5800ecf9de9de599bba35c04b566"
+            "url": "https://github.com/CnCNet/cncnet-yr-client-package/releases/download/yr-9.5.3/CnCNet5_YR_Installer_9.5.3.exe",
+            "hash": "d7ecb57f186702cb586b1c8356e7c3a61795843fcb287a871549516036efb11c"
         }
     },
     "installer": {
