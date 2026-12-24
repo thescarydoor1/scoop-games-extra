@@ -1,12 +1,12 @@
 {
-    "version": "1.12",
+    "version": "1.13",
     "description": "Open source re-implementation of Tomb Raider I, along with additional enhancements and bugfixes",
     "homepage": "https://lostartefacts.dev/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.12/TRX-1.12-Windows_Installer.exe",
-            "hash": "0d89d47ae92dcde29bac32726bcd073af50dbbe5f581e9fc7187bf34d2c7157b"
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Windows_Installer.exe",
+            "hash": "651ea2017f0151e56683a17bc0a3383e11d150de2c238cc41daa9142a23c0932"
         }
     },
     "installer": {
